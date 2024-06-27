@@ -24,4 +24,8 @@ Due to the dangerous nature of these samples, please contact the authors of MalN
 Due to large size of the dataset, we only provide a summary of the successful responses with their timestamp:
 [D-PC2](https://github.com/adava/CnCHunter/files/9532633/D-PC2.csv)
 
+## **Dataset of C2 fingerprints (see table 1 of AsiaCCS C2Miner paper)**
+This dataset contains the fingerprints (based on Algorithm 2) for the C2 addresses of malware that we collected: 
+[DFinger](https://github.com/user-attachments/files/16016031/fingerprints.csv)
+
 Please contact the authors of MalNet paper to obtain the raw traffic dataset.
