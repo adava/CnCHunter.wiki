@@ -1,7 +1,9 @@
-You can find the datasets used in the  _**MalNet: A binary-centric network-level profiling of IoT Malware, IMC 2022**_ paper here.
+You can find the datasets used in the  _**MalNet: A binary-centric network-level profiling of IoT Malware, IMC 2022**_ and _**C2Miner: Tricking IoT Malware into Revealing Live Command & Control Servers**_ papers here.
 ## **Dataset of C2 servers**
 These are C2 addresses found by CnCHunter and cross verified with VT and manually:
-[D-C2s](https://github.com/adava/CnCHunter/files/9532433/D-C2s.csv)
+[D-C2s](https://github.com/user-attachments/files/16015859/D-C2s_AsiaCCS.csv)
+
+_ASN, country and timestamp information is added._
 
 ## **Dataset of vulnerability Exploitations**
 These are the samples with the list of vulnerabilities that they exploit:
